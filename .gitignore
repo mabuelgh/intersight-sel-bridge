@@ -2,3 +2,5 @@
 .env
 # Ignore txt files
 *.txt
+# Ignore json files
+*.json
